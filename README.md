@@ -1,8 +1,8 @@
 # Chronic Disease Burden and Cognitive Performance in Older Adults
 
-**BMEN 600**  
-**Group 16**
-Abbey Currie, Danyang Chen, Karen Thomas, Kurt Yang
+## BMEN 600  
+## Group 16
+## Abbey Currie, Danyang Chen, Karen Thomas, Kurt Yang
 
 **Research question:** Among adults aged 65 or older, how much does adding a count of chronic conditions improve prediction of cognitive performance at the same interview beyond demographics, smoking status, and body mass index (BMI)?
 
